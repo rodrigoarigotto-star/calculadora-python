@@ -1,20 +1,20 @@
-#calculadora.py
-
-print("Bem vindo a calculadora em python ! ")
+# calculadora.py
+print("Bem-vindo à Calculadora em Python!")
+ 
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
- 
-soma = numero1 + numero2
-print("A soma é:", soma)
 
-subtracao = numero1 - numero2
-print("A subtração é:", subtracao)
+resultado = numero1 + numero2
+print("O resultado é:", resultado)
 
-multiplicacao = numero1 * numero2
-print("A multiplicação é:", multiplicacao)
+resultado = numero1 - numero2
+print("O resultado é:", resultado)
+
+resultado = numero1 * numero2
+print("O resultado é:", resultado)
 
 if numero2 != 0:
-    divisao = numero1 / numero2
-    print("A divisão é:", divisao)
+    resultado = numero1 / numero2
+    print("O resultado é:", resultado)
 else:
     print("Não é possível dividir por zero!")
