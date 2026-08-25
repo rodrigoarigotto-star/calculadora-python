@@ -12,3 +12,9 @@ print("A subtração é:", subtracao)
 
 multiplicacao = numero1 * numero2
 print("A multiplicação é:", multiplicacao)
+
+if numero2 != 0:
+    divisao = numero1 / numero2
+    print("A divisão é:", divisao)
+else:
+    print("Não é possível dividir por zero!")
